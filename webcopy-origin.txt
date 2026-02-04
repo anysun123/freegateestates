@@ -1,0 +1,936 @@
+Uri: https://fonts.googleapis.com/css?family=IBM+Plex+Sans:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap
+File Name: C:\Downloaded Web Sites\freegateestates.com\css-3
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Lato:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap
+File Name: C:\Downloaded Web Sites\freegateestates.com\css-2
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Montserrat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap
+File Name: C:\Downloaded Web Sites\freegateestates.com\css
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap
+File Name: C:\Downloaded Web Sites\freegateestates.com\css-1
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhobQ5g6voc.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhobQ5g6voc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhp8RJg6voc.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhp8RJg6voc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhpFRJg6voc.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhpFRJg6voc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQ5g6voc.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQ5g6voc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQpg6voc.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQpg6voc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqpQ5g6voc.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqpQ5g6voc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhrFQ5g6voc.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhrFQ5g6voc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD2FlDB6g9.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD2FlDB6g9.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6lhDB6g9.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6lhDB6g9.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llDB6g9.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llDB6g9.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDallDB6g9.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDallDB6g9.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDDV5DB6g9.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDDV5DB6g9.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDNF5DB6g9.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDNF5DB6g9.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDtFlDB6g9.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\ibmplexsans\v23\zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDtFlDB6g9.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u-w4BMUTPHjxsIPx-oPCc.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\lato\v25\S6u-w4BMUTPHjxsIPx-oPCc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHh30AXC-v.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\lato\v25\S6u8w4BMUTPHh30AXC-v.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHjxsAXC-v.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\lato\v25\S6u8w4BMUTPHjxsAXC-v.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh50XSwiPHA.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\lato\v25\S6u9w4BMUTPHh50XSwiPHA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPHA.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\lato\v25\S6u9w4BMUTPHh6UVSwiPHA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USSwiPHA.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\lato\v25\S6u9w4BMUTPHh7USSwiPHA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wWw.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\lato\v25\S6uyw4BMUTPHjx4wWw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI3wi_Gwfo.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\lato\v25\S6u_w4BMUTPHjxsI3wi_Gwfo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI5wq_Gwfo.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\lato\v25\S6u_w4BMUTPHjxsI5wq_Gwfo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI9w2_Gwfo.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\lato\v25\S6u_w4BMUTPHjxsI9w2_Gwfo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq0N6WXh0ow.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq0N6WXh0ow.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq3p6WXh0ow.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq3p6WXh0ow.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq5Z9WXh0ow.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq5Z9WXh0ow.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R8WXh0ow.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R8WXh0ow.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXh0ow.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXh0ow.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqw16WXh0ow.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqw16WXh0ow.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR6WXh0ow.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR6WXh0ow.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR9WXh0ow.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR9WXh0ow.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9WXh0ow.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9WXh0ow.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Hw5aX8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Hw5aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw5aX8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw5aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Xw5aX8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Xw5aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw5aX8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw5aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu173w5aX8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu173w5aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM73w5aX8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM73w5aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC73w5aX8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC73w5aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Hw5aX8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Hw5aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w5aX8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\montserrat\v31\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w5aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHQuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHQuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHXuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHXuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLl_XuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLl_XuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QuAj-lg.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QuAj-lg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabVmUiA8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabVmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbFmUiA8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbFmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaalmUiA8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaalmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjalmUiA8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjalmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEalmUiA8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEalmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEbVmUiA8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEbVmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v50/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtalmUiA8.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\s\roboto\v50\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtalmUiA8.ttf
+Content Type: font/ttf
+
+Uri: https://freegateestates.com/
+File Name: C:\Downloaded Web Sites\freegateestates.com\index.htm
+Content Type: text/html
+
+Uri: https://freegateestates.com/about-us/
+File Name: C:\Downloaded Web Sites\freegateestates.com\about-us\index.htm
+Content Type: text/html
+
+Uri: https://freegateestates.com/comments/feed/
+File Name: C:\Downloaded Web Sites\freegateestates.com\comments\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://freegateestates.com/contact-us/
+File Name: C:\Downloaded Web Sites\freegateestates.com\contact-us\index.htm
+Content Type: text/html
+
+Uri: https://freegateestates.com/feed/
+File Name: C:\Downloaded Web Sites\freegateestates.com\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://freegateestates.com/our-team/
+File Name: C:\Downloaded Web Sites\freegateestates.com\our-team\index.htm
+Content Type: text/html
+
+Uri: https://freegateestates.com/services/
+File Name: C:\Downloaded Web Sites\freegateestates.com\services\index.htm
+Content Type: text/html
+
+Uri: https://freegateestates.com/wp-content/plugins/all-in-one-seo-pack/dist/Lite/assets/css/table-of-contents/global.e90f6d47.css?ver=4.9.3
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\all-in-one-seo-pack\dist\Lite\assets\css\table-of-contents\global.e90f6d47.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/astra-sites/inc/lib/onboarding/assets/dist/template-preview/main.js?ver=09382f635556bec359b3
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\astra-sites\inc\lib\onboarding\assets\dist\template-preview\main.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\conditionals\apple-webkit.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\conditionals\e-swiper.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/conditionals/shapes.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\conditionals\shapes.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\frontend.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\widget-divider.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/widget-google_maps.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\widget-google_maps.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\widget-heading.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/widget-icon-box.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\widget-icon-box.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=3.24.3
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\widget-icon-list.min-1.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\widget-icon-list.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\widget-image-carousel.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\widget-image.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\widget-social-icons.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\widget-social-icons.min-1.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\css\widget-spacer.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\js\frontend-modules.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\js\frontend.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\js\webpack.runtime.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\animations\styles\fadeIn.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.34.0
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\eicons\css\elementor-icons.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.eot?5.45.0
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.svg?5.45.0
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.svg
+Content Type: image/svg+xml
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.ttf?5.45.0
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.ttf
+Content Type: font/ttf
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.45.0
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.woff2
+Content Type: font/woff2
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff?5.45.0
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.woff
+Content Type: font/woff
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\css\all.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\css\brands.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\css\fontawesome.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\css\solid.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\css\v4-shims.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=3.34.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\js\v4-shims.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot?
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.svg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.svg
+Content Type: image/svg+xml
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.ttf
+Content Type: font/ttf
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.woff
+Content Type: font/woff
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.woff2
+Content Type: font/woff2
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot?
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.svg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400.svg
+Content Type: image/svg+xml
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400.ttf
+Content Type: font/ttf
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400.woff
+Content Type: font/woff
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400.woff2
+Content Type: font/woff2
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot?
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.svg
+Content Type: image/svg+xml
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.ttf
+Content Type: font/ttf
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.woff
+Content Type: font/woff
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.woff2
+Content Type: font/woff2
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\swiper\v8\css\swiper.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementor\assets\lib\swiper\v8\swiper.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/libs/framework/assets/js/frontend-script.js?ver=3.7.8
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\libs\framework\assets\js\frontend-script.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/modules/elementskit-icon-pack/assets/css/ekiticons.css?ver=3.7.8
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\modules\elementskit-icon-pack\assets\css\ekiticons.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/modules/elementskit-icon-pack/assets/fonts/elementskit.woff?itek3h
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\modules\elementskit-icon-pack\assets\fonts\elementskit.woff
+Content Type: font/woff
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/widgets/init/assets/css/responsive.css?ver=3.7.8
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\widgets\init\assets\css\responsive.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css?ver=3.7.8
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\widgets\init\assets\css\widget-styles.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/widgets/init/assets/img/arrow.png
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\widgets\init\assets\img\arrow.png
+Content Type: image/png
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/widgets/init/assets/img/cross-out.svg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\widgets\init\assets\img\cross-out.svg
+Content Type: image/svg+xml
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/widgets/init/assets/img/sort_asc.png
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\widgets\init\assets\img\sort_asc.png
+Content Type: image/png
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/widgets/init/assets/img/sort_asc_disabled.png
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\widgets\init\assets\img\sort_asc_disabled.png
+Content Type: image/png
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/widgets/init/assets/img/sort_desc.png
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\widgets\init\assets\img\sort_desc.png
+Content Type: image/png
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/widgets/init/assets/js/animate-circle.min.js?ver=3.7.8
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\widgets\init\assets\js\animate-circle.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/widgets/init/assets/js/elementor.js?ver=3.7.8
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\widgets\init\assets\js\elementor.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/elementskit-lite/widgets/init/assets/js/widget-scripts.js?ver=3.7.8
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\elementskit-lite\widgets\init\assets\js\widget-scripts.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/header-footer-elementor/assets/css/header-footer-elementor.css?ver=2.8.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\header-footer-elementor\assets\css\header-footer-elementor.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/header-footer-elementor/inc/widgets-css/frontend.css?ver=2.8.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\header-footer-elementor\inc\widgets-css\frontend.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/metform/public/assets/css/metform-ui.css?ver=4.1.2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\metform\public\assets\css\metform-ui.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/metform/public/assets/css/style.css?ver=4.1.2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\metform\public\assets\css\style.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/metform/public/assets/css/text-editor.css?ver=4.1.2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\metform\public\assets\css\text-editor.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/plugins/metform/public/assets/js/app.js?ver=4.1.2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\metform\public\assets\js\app.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/metform/public/assets/js/htm.js?ver=4.1.2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\metform\public\assets\js\htm.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/metform/public/assets/js/recaptcha-support.js?ver=4.1.2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\metform\public\assets\js\recaptcha-support.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/metform/public/assets/lib/cute-alert/cute-alert.js?ver=4.1.2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\metform\public\assets\lib\cute-alert\cute-alert.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/plugins/metform/public/assets/lib/cute-alert/style.css?ver=4.1.2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\plugins\metform\public\assets\lib\cute-alert\style.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/themes/astra/assets/css/minified/main.min.css?ver=4.8.3
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\themes\astra\assets\css\minified\main.min.css
+Content Type: text/css
+
+Uri: https://freegateestates.com/wp-content/themes/astra/assets/js/minified/frontend.min.js?ver=4.8.3
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\themes\astra\assets\js\minified\frontend.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/about-us-1.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\about-us-1.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/background1-300x177.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\background1-300x177.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/background1-768x452.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\background1-768x452.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/background1.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\background1.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Barrister-Ben-300x168.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Barrister-Ben-300x168.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Barrister-Ben.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Barrister-Ben.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/building-1.png
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\building-1.png
+Content Type: image/png
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/building-2.png
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\building-2.png
+Content Type: image/png
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/building.png
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\building.png
+Content Type: image/png
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Chinonso-300x157.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Chinonso-300x157.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Chinonso.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Chinonso.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/contact-us.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\contact-us.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/cropped-Freegate-Estates-Limited-Logo-scaled-1-1024x171.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\cropped-Freegate-Estates-Limited-Logo-scaled-1-1024x171.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/cropped-Freegate-Estates-Limited-Logo-scaled-1-1536x257.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\cropped-Freegate-Estates-Limited-Logo-scaled-1-1536x257.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/cropped-Freegate-Estates-Limited-Logo-scaled-1-217x36.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\cropped-Freegate-Estates-Limited-Logo-scaled-1-217x36.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/cropped-Freegate-Estates-Limited-Logo-scaled-1-300x50.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\cropped-Freegate-Estates-Limited-Logo-scaled-1-300x50.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/cropped-Freegate-Estates-Limited-Logo-scaled-1-768x129.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\cropped-Freegate-Estates-Limited-Logo-scaled-1-768x129.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/cropped-Freegate-Estates-Limited-Logo-scaled-1.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\cropped-Freegate-Estates-Limited-Logo-scaled-1.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Emeka_Nwosu1-150x150.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Emeka_Nwosu1-150x150.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Emeka_Nwosu1-300x300.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Emeka_Nwosu1-300x300.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Emeka_Nwosu1.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Emeka_Nwosu1.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/estate-elegant-flat-300x201.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\estate-elegant-flat-300x201.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/estate-elegant-flat.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\estate-elegant-flat.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/estate-family-home-300x201.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\estate-family-home-300x201.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/estate-family-home.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\estate-family-home.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/estate-living-room-300x200.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\estate-living-room-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/estate-living-room.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\estate-living-room.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/estate-modern-apartment-300x201.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\estate-modern-apartment-300x201.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/estate-modern-apartment.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\estate-modern-apartment.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/freegate_cta.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\freegate_cta.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Freegate_Estates_Limited_Logo.png
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Freegate_Estates_Limited_Logo.png
+Content Type: image/png
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Happiness-300x277.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Happiness-300x277.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Happiness.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Happiness.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/home-architecture.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\home-architecture.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/home_banner.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\home_banner.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/home_potrait.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\home_potrait.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/house1.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\house1.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/house2-Copy.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\house2-Copy.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/house3.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\house3.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/img-06-free-img-300x200.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\img-06-free-img-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/img-06-free-img.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\img-06-free-img.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/img-07-free-img-300x200.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\img-07-free-img-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/img-07-free-img.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\img-07-free-img.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/img-08-free-img-300x200.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\img-08-free-img-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/img-08-free-img.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\img-08-free-img.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/img-09-free-img-300x200.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\img-09-free-img-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/img-09-free-img.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\img-09-free-img.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/img-10-free-img-300x200.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\img-10-free-img-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/img-10-free-img.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\img-10-free-img.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/manor-house1750x800.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\manor-house1750x800.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/modern-apartment-300x201.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\modern-apartment-300x201.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/modern-apartment.jpg
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\modern-apartment.jpg
+Content Type: image/jpeg
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/office-freegate-1024x480.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\office-freegate-1024x480.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/office-freegate-1536x720.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\office-freegate-1536x720.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/office-freegate-300x141.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\office-freegate-300x141.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/office-freegate-768x360.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\office-freegate-768x360.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/office-freegate.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\office-freegate.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Paul-Ajayi2-300x277.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Paul-Ajayi2-300x277.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-content/uploads/2024/10/Paul-Ajayi2.webp
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-content\uploads\2024\10\Paul-Ajayi2.webp
+Content Type: image/webp
+
+Uri: https://freegateestates.com/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-includes\js\dist\dom-ready.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-includes/js/dist/element.min.js?ver=6a582b0c827fa25df3dd
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-includes\js\dist\element.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-includes/js/dist/escape-html.min.js?ver=6561a406d2d232a6fbd2
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-includes\js\dist\escape-html.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-includes\js\dist\vendor\react-dom.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-includes/js/dist/vendor/react.min.js?ver=18.3.1.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-includes\js\dist\vendor\react.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-includes\js\jquery\jquery-migrate.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-includes\js\jquery\jquery.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-includes\js\jquery\ui\core.min.js
+Content Type: text/javascript
+
+Uri: https://freegateestates.com/wp-json/
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\index.htm
+Content Type: application/json
+
+Uri: https://freegateestates.com/wp-json/oembed/1.0/embed?url=https:%2F%2Ffreegateestates.com%2F
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\oembed\1.0\embed
+Content Type: application/json
+
+Uri: https://freegateestates.com/wp-json/oembed/1.0/embed?url=https:%2F%2Ffreegateestates.com%2F&format=xml
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\oembed\1.0\embed-1
+Content Type: text/xml
+
+Uri: https://freegateestates.com/wp-json/oembed/1.0/embed?url=https:%2F%2Ffreegateestates.com%2Fabout-us%2F
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\oembed\1.0\embed-2
+Content Type: application/json
+
+Uri: https://freegateestates.com/wp-json/oembed/1.0/embed?url=https:%2F%2Ffreegateestates.com%2Fabout-us%2F&format=xml
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\oembed\1.0\embed-3
+Content Type: text/xml
+
+Uri: https://freegateestates.com/wp-json/oembed/1.0/embed?url=https:%2F%2Ffreegateestates.com%2Fcontact-us%2F
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\oembed\1.0\embed-8
+Content Type: application/json
+
+Uri: https://freegateestates.com/wp-json/oembed/1.0/embed?url=https:%2F%2Ffreegateestates.com%2Fcontact-us%2F&format=xml
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\oembed\1.0\embed-9
+Content Type: text/xml
+
+Uri: https://freegateestates.com/wp-json/oembed/1.0/embed?url=https:%2F%2Ffreegateestates.com%2Four-team%2F
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\oembed\1.0\embed-4
+Content Type: application/json
+
+Uri: https://freegateestates.com/wp-json/oembed/1.0/embed?url=https:%2F%2Ffreegateestates.com%2Four-team%2F&format=xml
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\oembed\1.0\embed-5
+Content Type: text/xml
+
+Uri: https://freegateestates.com/wp-json/oembed/1.0/embed?url=https:%2F%2Ffreegateestates.com%2Fservices%2F
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\oembed\1.0\embed-6
+Content Type: application/json
+
+Uri: https://freegateestates.com/wp-json/oembed/1.0/embed?url=https:%2F%2Ffreegateestates.com%2Fservices%2F&format=xml
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\oembed\1.0\embed-7
+Content Type: text/xml
+
+Uri: https://freegateestates.com/wp-json/wp/v2/pages/12
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\wp\v2\pages\12
+Content Type: application/json
+
+Uri: https://freegateestates.com/wp-json/wp/v2/pages/137
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\wp\v2\pages\137
+Content Type: application/json
+
+Uri: https://freegateestates.com/wp-json/wp/v2/pages/208
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\wp\v2\pages\208
+Content Type: application/json
+
+Uri: https://freegateestates.com/wp-json/wp/v2/pages/245
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\wp\v2\pages\245
+Content Type: application/json
+
+Uri: https://freegateestates.com/wp-json/wp/v2/pages/90
+File Name: C:\Downloaded Web Sites\freegateestates.com\wp-json\wp\v2\pages\90
+Content Type: application/json
+
+Uri: https://freegateestates.com/xmlrpc.php?rsd
+File Name: C:\Downloaded Web Sites\freegateestates.com\xmlrpc.php
+Content Type: text/xml
+
+Uri: https://google.com/recaptcha/api.js?render=explicit
+File Name: C:\Downloaded Web Sites\freegateestates.com\recaptcha\api.js
+Content Type: text/javascript
+
